@@ -245,7 +245,7 @@ There's another important function that can be called from here. It belongs to P
   * **set\_next\_dissector(dissector\_name, length = REMAINING\_LENGTH)** - When being called from a function, it'll only change the next dissector for the current packet.
 
 Useful tip:
-  * The item after the PyFunctionItem (or the next dissector, if it is the last item) will be read beginning in *packet.offset*, don't forget to set it to the right position if necessary.
+  * The item after the PyFunctionItem (or the next dissector, if it is the last item) will be read beginning in **packet.offset**, don't forget to set it to the right position if necessary.
 
 ### DissectorItem
 An item that calls another dissector.
