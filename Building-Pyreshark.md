@@ -6,7 +6,7 @@ Currently the plugin can be compiled for win32, win64 and linux.
 
 2. Build Wireshark.
 
-3. Get pyreshark's source through hg clone.
+3. Get pyreshark's source through git clone.
 
 4. Place pyreshark's source in the plugins dir of Wireshark's source.
 
@@ -20,7 +20,7 @@ Currently the plugin can be compiled for win32, win64 and linux.
 ## Linux Instructions
 1. Get Wireshark's source.
 
-2. Get pyreshark's source through hg clone.
+2. Get pyreshark's source through git clone.
 
 3. Place pyreshark's source in the plugins dir of Wireshark's source.
 
