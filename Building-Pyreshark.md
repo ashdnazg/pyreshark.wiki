@@ -2,7 +2,7 @@ Currently the plugin can be compiled for win32, win64 and linux.
 
 ## Win32/64 Instructions
 
-1. Get Wireshark's source.
+1. Get Wireshark's source. (version 1.10 or 1.12 is required)
 
 2. Build Wireshark.
 
